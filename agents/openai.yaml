@@ -1,4 +1,4 @@
 interface:
   display_name: "Academic English Writing"
-  short_description: "Rewrite Chinese research manuscripts in idiomatic English"
-  default_prompt: "Use $academic-english-writing to rewrite this manuscript in journal English and check it against the original."
+  short_description: "Translate, compare and verify academic English manuscripts"
+  default_prompt: "Use $academic-english-writing to translate this manuscript into idiomatic English, preserve its logic, and verify each sentence against the original."
