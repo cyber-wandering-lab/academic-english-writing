@@ -1,3 +1,5 @@
+![academic-english-writing 介绍图](intro-premium.png)
+
 # academic-english-writing
 
 中文论文英译科研润色 Skill：帮助将中文科研论文草稿译为准确、自然、符合学术规范的英文，并进行科研写作润色。
